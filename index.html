@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>water UI practice</title>
+    <link rel="preconect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter">
+    <link rel="stylesheet" href="./CSS/variables.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+   <main class="app-shell">
+    <header class="topbar">
+       <div class="brand">
+       <span class="brand-avatar"> 👨🏿‍🍳</span>
+       <span>Carlos></span>
+
+       </div>
+    <button class="icon-button menu-toggle" 
+    id="menu-togle" aria-labelle="open-menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <div class="top-actions">
+        <button class="icon-button theme-toggle" aria-level="toggle thene">🌙</button>
+    </div>
+    </header>
+    <nav class="main-nav" id="mainNav">
+        <button class="nav-link" data-page="profile">Profile</button>
+        <button class="nav-link  active" data-page="schedules">Schedule</button>
+        <button class="nav-link" data-page="reviews">Reviews</button>
+    </nav>
+
+    <section class="page profile-page active-page" id="profile">
+        <div class="profile-hero">
+            <div class="profile-avatar large">CR</div>
+            <div>
+                <p class="eyebrow">WAITER PROFILE</p>
+                <h1>Carlos Ruiz</h1>
+                <p class="muted">friendly service. fast hands, fresh energy</p>
+                <button class="outline-button" id="editProfile">Edit profile</button>
+            </div>
+        </div>
+        <div class="profile-grid">
+            <article class="card about-card">
+                <div class="card-heading">
+                    <h2>About Carlos</h2>
+                <span class="status-dot">Available</span>
+                </div>
+                <p>carlos is an expirence wetwer who enjoy creating a warm expirience for every guess</p>
+                <div class="stats">
+                    <div><strong>5</strong><span>Yes</span></div>
+                    <div><strong>4.8</strong><span>Rating</span></div>
+                    <div><strong>312</strong><span>others</span></div>
+                </div>
+            </article>
+
+            <article class="card">
+                <h2>Specialties</h2>
+                <div class="tag-list">
+                    <span>Fine dining</span>
+                     <span>Fast Services</span>
+                      <span>Customer care</span>
+                       <span>Events</span>
+                </div>
+            </article>
+
+            <article class="card quote-card">
+                <span class="quote-mark">"</span>
+                <p>excellence service is noticed because it feels natural.</p>
+                <small>- Carlos</small>
+            </article>
+
+            <article class="card contact-card">
+              <h2>Quick actions</h2>
+              <button class="action-row" id="messageButton">
+                <span>✉</span>
+                 Message Carlos <b>></b>
+              </button>
+              <button class="action-row" id="callButton">
+                <span>📞</span>
+                 Contact Waiter <b><</b>
+              </button>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="page Schedule-page active-page" id="Schedule">
+       <div class="section-heading">
+        <div>
+        <p class="eyebrow">AVAILABLE</p>
+        <h1>SCHEDULE</h1>
+         </div>
+        <span class="month-label">October 2024</span>
+      </div>
+
+      <article class="calender-card card">
+        <div class="calender-header">
+            <button class="calender-arrow" aria-label="Previous-month"><</button>
+            <strong>Octorber 2024</strong>
+            <button class="calender-arrow" aria-label="Next-month">></button>
+        </div>
+
+        <div class="calender-grid weekdays">
+            <span>Mo</span>
+            <span>Tu</span>
+            <span>We</span>
+            <span>th</span>
+            <span>Fr</span>
+            <span>Sa</span>
+            <span>Su</span>
+        </div>
+
+        <div class="calender-grid dates">
+            <span class="muted-date">30</span>
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>5</span>
+            <span>6</span>
+            <span>7</span>
+            <span class="selected">8</span>
+            <span>9</span>
+            <span>10</span>
+            <span>11</span>
+            <span>12</span>
+            <span>13</span>
+            <span>14</span>
+            <span>16</span>
+            <span>17</span>
+            <span>18</span>
+            <span>19</span>
+            <span>20</span>
+            <span>21</span>
+            <span>22</span>
+            <span>23</span>
+            <span>24</span>
+            <span>25</span>
+            <span>26</span>
+            <span>27</span>
+            <span class="muted-date">28</span>
+            <span class="muted-date">29</span>
+            <span>30</span>
+            <span>31</span>
+            <span class="muted-date">1</span>
+            <span class="muted-date">2</span>
+            <span class="muted-date">3</span>
+        </div>
+        </article>
+
+        <div class="empty-state">
+            <div class="moon-icon">🌙</div>
+            <p>No shift today, enjoy your time off!</p>
+        </div>
+
+        <button class="primary-button Schedule-button" id="scheduleButton">Schedule Request</button>
+      
+    </section>
+
+    <section class="page reviews-page active-page" id="reviews">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CUSTOMER FEEDBACK</p>
+                <h1>Reviews</h1>
+            </div>
+            <div class="rating-summary">
+                <strong>4.8</strong>
+                <span>⭐⭐⭐⭐⭐</span>
+            </div>
+        </div>
+
+        <article class="card reviews-card">
+            <div class="reviewer">
+                <div class="profile-avatar">CR</div>
+                <div>
+                    <strong>Carlos Ruiz</strong>
+                    <p class="muted">5 years of experience</p>
+                </div>
+            </div>
+
+            <h2 class="rate-title">Rate Carlos</h2>
+            <div class="stars" id="stars" aria-label="choose a rating">
+                <button class="data-rating" data-rating="1">⭐</button>
+                <button class="data-rating" data-rating="2">⭐</button>
+                <button class="data-rating" data-rating="3">⭐</button>
+                <button class="data-rating" data-rating="4">⭐</button>
+                <button class="data-rating" data-rating="5">⭐</button>
+            </div>
+            <label for="feedback" class="feedback">Your feedback</label>
+            <textarea  id="feedback"
+            placeholder="tell us your experience,,,">
+            
+            Our waiter was incredibly and made our dining experience wonderfull. He was Quick with our orders and had a great attitude</textarea>
+            <div class="review-tags">
+                <button>Polite</button>
+                <button>Friendly</button>
+                <button class="selected-tag">Knowledgably</button>
+                <button>Fast</button>
+            </div>
+
+            <button class="primary-button" id="submitReview">Submit</button>
+        </article>
+    </section>
+   </main>
+   <div class="toast" id="toost" role="status"></div> 
+   <script src="./JS/app.js"></script>
+</body>
+</html>
